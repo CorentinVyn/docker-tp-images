@@ -74,8 +74,17 @@ Les commandes doivent etre fournies dans un fichier separe `COMMANDS.md`.
 ## Questions de reflexion
 
 - Quelle est la difference de taille entre `1.0.0` et `2.0.0` ?
+j'ai une différence de 4mb
+
 - Pourquoi `pytest` ne doit pas rester dans l'image de production ?
+
+pytest ne sert qu'à tester, lorsque l'application tourne il ne sert à rien
+
 - Comment recuperer explicitement la version `1.0.0` depuis Docker Hub ?
+
+avec la ligne de commande 
+docker pull corentinvyn/hello-flask:1.0.0
+
 
 ## Criteres de validation
 
